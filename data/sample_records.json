@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2024-02-02",
+    "item": "Groceries",
+    "category": "food",
+    "amount": 320.75,
+    "payment_method": "wallet",
+    "note": "Weekly shop"
+  },
+  {
+    "date": "2024-03-14",
+    "item": "Coffee",
+    "category": "beverages",
+    "amount": 18.5,
+    "payment_method": "card",
+    "note": "Latte with oat milk"
+  },
+  {
+    "date": "2024-03-20",
+    "item": "Movie night",
+    "category": "entertainment",
+    "amount": 95.0,
+    "payment_method": "cash",
+    "note": "Tickets and snacks"
+  }
+]
